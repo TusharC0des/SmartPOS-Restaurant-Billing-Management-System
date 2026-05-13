@@ -1,0 +1,107 @@
+/* --- ANALYTICS CARD STYLING --- */
+.report-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Soft shadow for modern look */
+}
+
+.report-card h5 { 
+    font-size: 18px; 
+    margin-top: 5px; 
+}
+
+/* --- ICON BOX COLORS --- */
+.icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.icon-box.cash { background: #e8f5e9; color: #2e7d32; } /* Green for Cash */
+.icon-box.upi { background: #e3f2fd; color: #1565c0; }  /* Blue for UPI */
+.icon-box.rev { background: #f5f5f5; color: #424242; }  /* Dark Grey for Revenue */
+.icon-box.orders { background: #f3e5f5; color: #7b1fa2; } /* Purple for Orders */
+
+/* --- BADGES & TRENDS --- */
+.badge-percent {
+    background: #f8f9fa;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    color: #666;
+    height: fit-content;
+}
+
+.badge-trend.pos {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* --- THEMED REPORT BUTTONS --- */
+.btn-report { 
+    background: #f8f9fa; 
+    border: 1px solid #eee; 
+    font-size: 11px; 
+    padding: 5px 15px; 
+    color: #666; 
+}
+
+.btn-report.active { 
+    background: #1f2a40; 
+    color: white; 
+    border-color: #1f2a40; /* Dark sidebar blue for active state */
+}
+
+.btn-date { 
+    background: white; 
+    border: 1px solid #eee; 
+    font-size: 11px; 
+    padding: 5px 12px; 
+    font-weight: 600; 
+}
+
+/* --- SESSION PROGRESS BARS --- */
+.bg-orange { background-color: #ff5c1c !important; }        /* Primary Orange */
+.bg-orange-medium { background-color: #ff8a5a !important; } /* Mid Tone */
+.bg-orange-light { background-color: #ffbc9f !important; }  /* Light Tone */
+
+.progress { 
+    background-color: #f1f3f5; 
+    border-radius: 10px; 
+}
+
+/* --- ITEM & LIST STYLING --- */
+.text-orange { 
+    color: #ff5c1c; 
+}
+
+.item-list img { 
+    border: 1px solid #eee; 
+    object-fit: cover; 
+}
+
+/* --- GRAPH UTILITIES --- */
+.legend { 
+    font-size: 10px; 
+    color: #666; 
+    font-weight: 600; 
+}
+
+.session-select { 
+    font-size: 11px; 
+    width: 110px !important; 
+    border-radius: 8px; 
+}
+
+.chart-container img {
+    width: 100%;
+    opacity: 0.7; /* Ensures graph curve is visible but not overpowering */
+}

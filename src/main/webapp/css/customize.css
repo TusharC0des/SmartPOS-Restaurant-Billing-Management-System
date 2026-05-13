@@ -1,0 +1,333 @@
+/* ============================================================
+   MAHALAXMI - CUSTOMIZE ORDER PAGE
+   style.css
+   ============================================================ */
+
+/* ── GOOGLE FONTS ── */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ── RESET ── */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── BODY / BACKGROUND ── */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: url('/img/dashbord-bg.png') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ── OVERLAY (blur + darken) ── */
+.customize-overlay {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ── CARD ── */
+.customize-card {
+    background: #ffffff;
+    width: 520px;
+    max-width: 98%;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+    position: relative;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes popIn {
+    from { transform: scale(0.88); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+}
+
+/* ── CLOSE BUTTON ── */
+.close-btn {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #f0f0f0;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 14px;
+    z-index: 10;
+    transition: background 0.2s;
+}
+.close-btn:hover { background: #e0e0e0; }
+
+/* ── PRODUCT HEADER (thumbnail + info row) ── */
+.product-header {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 20px 20px 0;
+}
+
+/* ── PRODUCT THUMBNAIL (small 90x90) ── */
+.product-thumb {
+    width: 90px;
+    height: 90px;
+    border-radius: 14px;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* ── PRODUCT META (right of thumbnail) ── */
+.product-meta {
+    flex: 1;
+    padding-top: 2px;
+}
+
+/* ── CATEGORY BADGE ── */
+.category-badge {
+    display: inline-block;
+    background: #fff3ee;
+    color: #ff5c1c;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    padding: 2px 8px;
+    margin-bottom: 5px;
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+}
+
+/* ── PRODUCT NAME ── */
+.product-name,
+#displayName {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+.image-container {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 16px;
+    position: relative;
+}
+
+.product-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+
+/* ── PRODUCT DESCRIPTION ── */
+.product-desc,
+#displayDesc {
+    font-size: 0.78rem;
+    color: #888;
+    line-height: 1.4;
+}
+
+/* ── PRICE ROW ── */
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.price-tag,
+#displayPriceBase {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #ff5c1c;
+}
+
+.per-item {
+    font-size: 0.65rem;
+    color: #aaa;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* ── INFO PILLS ROW ── */
+.info-pills {
+    display: flex;
+    gap: 6px;
+    padding: 12px 20px 0;
+    flex-wrap: wrap;
+}
+
+.info-pill {
+    background: #f8f8f8;
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 0.72rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.info-pill i {
+    color: #ff5c1c;
+    margin-right: 4px;
+}
+
+/* ── DIVIDER ── */
+.divider {
+    height: 1px;
+    background: #f0f0f0;
+    margin: 16px 20px;
+}
+
+/* ── FORM AREA ── */
+.form-area {
+    padding: 0 20px 20px;
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+    font-size: 0.68rem;
+    color: #aaa;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 8px;
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+}
+
+/* ── QUANTITY BOX ── */
+.qty-box {
+    display: flex;
+    align-items: center;
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 6px 12px;
+    width: fit-content;
+    margin-bottom: 16px;
+}
+
+.qty-btn {
+    border: none;
+    background: none;
+    color: #ff5c1c;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 4px;
+    line-height: 1;
+    transition: transform 0.1s;
+}
+.qty-btn:active { transform: scale(0.85); }
+
+.qty-val {
+    margin: 0 16px;
+    font-weight: 700;
+    font-size: 16px;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* ── KITCHEN NOTES TEXTAREA ── */
+textarea.form-control {
+    font-size: 0.82rem;
+    border-radius: 12px;
+    border: 1.5px solid #eee;
+    padding: 10px 12px;
+    width: 100%;
+    resize: none;
+    font-family: 'DM Sans', sans-serif;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s;
+    margin-bottom: 16px;
+}
+textarea.form-control:focus {
+    border-color: #ff5c1c;
+    box-shadow: none;
+}
+
+/* ── TOTAL ROW ── */
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.total-label {
+    font-size: 0.72rem;
+    color: #aaa;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+}
+
+.total-amount,
+#totalPrice {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #1a1a1a;
+}
+
+/* ── ADD TO BUCKET BUTTON ── */
+.btn-add {
+    background: #ff5c1c;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 14px;
+    font-weight: 700;
+    width: 100%;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.15s;
+    font-family: 'Syne', sans-serif;
+    letter-spacing: 0.3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.btn-add:hover  { background: #e44d15; }
+.btn-add:active { transform: scale(0.98); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 480px) {
+    .customize-card { border-radius: 18px; }
+
+    .product-thumb {
+        width: 75px;
+        height: 75px;
+    }
+
+    .product-name,
+    #displayName { font-size: 1rem; }
+
+    .total-amount,
+    #totalPrice { font-size: 1.35rem; }
+}

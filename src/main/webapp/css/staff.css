@@ -1,0 +1,89 @@
+/* Layout & Buttons */
+.search-container-staff {
+    position: relative;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    width: 280px;
+}
+
+.search-container-staff i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.btn-orange-staff {
+    background: #ff5c1c;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    padding: 8px 20px;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-orange-staff:hover { background: #e44d15; color: white; }
+
+/* Staff Cards */
+.staff-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    background: white;
+}
+
+.staff-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.status-indicator {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.status-indicator.online { background: #28a745; }
+.status-indicator.offline { background: #ffc107; }
+
+.text-orange { color: #ff5c1c; }
+
+.btn-outline-light-staff {
+    border: 1px solid #eee;
+    background: #f8f9fa;
+    color: #666;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 6px 15px;
+    border-radius: 6px;
+}
+
+/* Register Card */
+.register-card {
+    border: 2px dashed #eee;
+    background: #fafafa;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.register-card:hover { border-color: #ff5c1c; background: #fffcfb; }
+
+.add-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: white;
+    border: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff5c1c;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}

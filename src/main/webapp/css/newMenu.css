@@ -1,0 +1,107 @@
+/* Color Palette */
+.text-orange { color: #ff5c1c !important; }
+.btn-orange { background-color: #ff5c1c; color: white; border: none; font-weight: 600; padding: 8px 16px; border-radius: 8px; font-size: 13px; }
+.btn-orange:hover { background-color: #e44d15; color: white; }
+.btn-outline-orange { border-color: #ff5c1c; color: #ff5c1c; background: transparent; font-weight: bold; font-size: 10px; }
+
+/* Main Card Styling */
+.form-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.form-control, .form-select {
+    background-color: #f8f9fa;
+    border: 1px solid #eee;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px; /* Smaller font for inputs */
+}
+
+.form-control::placeholder {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Category Dropdown Styling */
+.form-select#inputCategory {
+    background-color: #ff5c1c;
+    color: white;
+    border: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+.form-select#inputCategory option {
+    background-color: white;
+    color: #333;
+}
+
+/* Upload Area */
+.border-dashed {
+    border: 2px dashed #ddd;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.border-dashed:hover {
+    border-color: #ff5c1c;
+    background-color: #fff8f5;
+}
+
+/* Preview Card Styling */
+.preview-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card-img-container {
+    height: 140px;
+    overflow: hidden;
+}
+
+.card-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.price-badge {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: white;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    color: #1f2a40;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- THEMED BREADCRUMB STYLES --- */
+.breadcrumb-item a {
+    color: #ff5c1c; /* Your signature orange */
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.breadcrumb-item a:hover {
+    color: #e44d15;
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: #1f2a40; /* Your sidebar dark blue */
+    font-weight: 700;
+}
+
+/* Custom separator color (the slash /) */
+.breadcrumb-item + .breadcrumb-item::before {
+    color: #ccc;
+}
