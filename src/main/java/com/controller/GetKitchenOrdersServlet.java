@@ -9,7 +9,6 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.sql.*;
 import java.time.LocalDateTime;
-import java.time.temporal.ChronoUnit;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 
@@ -54,14 +53,17 @@ public class GetKitchenOrdersServlet extends HttpServlet {
                     }
 
                     long minutes = 0;
+
                     try {
                         Timestamp orderDate = rs.getTimestamp("orderDate");
+
                         if (orderDate != null) {
-                            minutes = ChronoUnit.MINUTES.between(
-                                orderDate.toLocalDateTime(),
-                                LocalDateTime.now()
-                            );
+                            minutes = java.time.Duration.between(
+                                    orderDate.toLocalDateTime(),
+                                    LocalDateTime.now()
+                            ).toMinutes();
                         }
+
                     } catch (Exception e) {
                         minutes = 0;
                     }

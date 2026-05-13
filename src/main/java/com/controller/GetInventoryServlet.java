@@ -13,7 +13,6 @@ import java.time.format.DateTimeFormatter;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 
-
 @WebServlet("/getInventoryServlet")
 public class GetInventoryServlet extends HttpServlet {
 
@@ -90,17 +89,18 @@ public class GetInventoryServlet extends HttpServlet {
 
     private String formatTimeAgo(Timestamp timestamp) {
         if (timestamp == null) return "Never";
+
         LocalDateTime time = timestamp.toLocalDateTime();
         LocalDateTime now = LocalDateTime.now();
-        
-        long minutes = java.time.temporal.ChronoUnit.MINUTES.between(time, now);
-        long hours = java.time.temporal.ChronoUnit.HOURS.between(time, now);
-        long days = java.time.temporal.ChronoUnit.DAYS.between(time, now);
+
+        long minutes = java.time.Duration.between(time, now).toMinutes();
+        long hours = java.time.Duration.between(time, now).toHours();
+        long days = java.time.Duration.between(time, now).toDays();
 
         if (minutes < 60) return minutes + " mins ago";
         if (hours < 24) return hours + " hrs ago";
         if (days < 7) return days + " days ago";
-        
+
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("MMM d");
         return time.format(formatter);
     }
